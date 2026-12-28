@@ -1,0 +1,306 @@
+.headerGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: 36px;
+  align-items: start;
+  margin-bottom: 36px;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.badgeLime,
+.metaChip {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+}
+
+.badgeLime {
+  border: 1px solid var(--lime-border);
+  background: var(--lime-dim);
+  color: var(--lime);
+}
+
+.metaChip {
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.kpiPair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--border-strong);
+  background: var(--bg-panel);
+}
+
+.kpi {
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi:first-child {
+  border-right: 1px solid var(--border);
+}
+
+.kpiLabel {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.kpiVal {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--lime);
+  line-height: 1.1;
+}
+
+.kpiSub {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-secondary);
+}
+
+/* Lab Tabs */
+.tabBar {
+  display: flex;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.tabBtn {
+  padding: 13px 20px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border-right: 1px solid var(--border);
+  transition: color 0.16s ease, background 0.16s ease;
+}
+
+.tabBtn:hover {
+  color: var(--text);
+  background: var(--bg-hover);
+}
+
+.tabActive {
+  color: var(--lime);
+  background: var(--lime-dim);
+}
+
+.labPanel {
+  padding: 30px 28px;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: rgba(12, 14, 18, 0.55);
+  min-height: 220px;
+}
+
+/* Abstract */
+.abstractLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.abstractText {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.factTable {
+  border-top: 1px solid var(--border);
+}
+
+.factRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.82rem;
+}
+
+.factRow span {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.factRow strong {
+  font-weight: 500;
+  color: var(--text);
+  text-align: right;
+}
+
+/* Architecture Pipeline */
+.pipeline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stage {
+  position: relative;
+  padding: 18px 14px;
+  border: 1px solid var(--border-strong);
+  background: #0b0e13;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stageStep {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--lime);
+  letter-spacing: 0.1em;
+}
+
+.stage h4 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.stage p {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.stageArrow {
+  position: absolute;
+  right: -11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--lime);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  z-index: 2;
+}
+
+/* XAI Grid */
+.xaiGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--border);
+}
+
+.xaiCol {
+  padding: 22px 20px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.xaiCol:last-child {
+  border-right: none;
+}
+
+.xaiCode {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--violet);
+  letter-spacing: 0.1em;
+}
+
+.xaiCol h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.xaiCol p {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Comparison */
+.compNote {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.compList {
+  border-top: 1px solid var(--border);
+}
+
+.compRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.compPrimary {
+  background: var(--lime-dim);
+  border-left: 2px solid var(--lime);
+}
+
+.compModel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.primaryTag {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--lime);
+  border: 1px solid var(--lime-border);
+  padding: 1px 6px;
+}
+
+.compStat {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.compPrimary .compStat {
+  color: var(--lime);
+}
+
+@media (max-width: 980px) {
+  .headerGrid,
+  .abstractLayout {
+    grid-template-columns: 1fr;
+  }
+  .pipeline {
+    grid-template-columns: 1fr;
+  }
+  .stageArrow {
+    display: none;
+  }
+  .xaiGrid {
+    grid-template-columns: 1fr;
+  }
+  .xaiCol {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .xaiCol:last-child {
+    border-bottom: none;
+  }
+}

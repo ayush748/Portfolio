@@ -1,0 +1,146 @@
+.panel {
+  border: 1px solid var(--border-strong);
+  background: rgba(10, 12, 16, 0.88);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resetBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-secondary);
+}
+
+.resetBtn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.pipeline {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  padding: 6px 2px;
+}
+
+.nodeWrap {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.nodeWrap:last-child {
+  flex: 0 0 auto;
+}
+
+.node {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  border: 1px solid var(--border);
+  background: #0d1015;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.nodeDot {
+  width: 5px;
+  height: 5px;
+  background: var(--text-muted);
+}
+
+.nodeReached {
+  border-color: var(--lime-border);
+  color: var(--text);
+  background: var(--lime-dim);
+}
+
+.nodeReached .nodeDot {
+  background: var(--lime);
+}
+
+.nodeCurrent {
+  border-color: var(--blue);
+  box-shadow: 0 0 12px rgba(100, 163, 255, 0.35);
+}
+
+.edge {
+  flex: 1;
+  min-width: 10px;
+  height: 1px;
+  background: var(--border-strong);
+  transition: background 0.2s;
+}
+
+.edgeLit {
+  background: var(--lime);
+  box-shadow: 0 0 8px rgba(184, 255, 56, 0.4);
+}
+
+.logBox {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 76px;
+}
+
+.placeholder {
+  color: var(--text-muted);
+}
+
+.logLine {
+  display: flex;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+.logLime {
+  color: var(--lime);
+}
+
+.logBlue {
+  color: var(--blue);
+}

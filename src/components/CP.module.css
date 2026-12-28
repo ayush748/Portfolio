@@ -1,0 +1,60 @@
+.lcCard { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; padding: 36px; background: linear-gradient(135deg,rgba(255,184,0,0.06) 0%,rgba(124,90,245,0.06) 100%); border: 1px solid rgba(255,184,0,0.22); border-radius: 24px; margin-bottom: 36px; backdrop-filter: blur(24px); }
+.lcLeft {}
+.lcHeader { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.lcIcon { font-size: 2rem; }
+.lcTitle { font-size: 1.4rem; font-weight: 900; color: #fff; }
+.lcHandle { font-family: 'JetBrains Mono',monospace; font-size: .82rem; color: #ffb800; background: rgba(255,184,0,0.1); padding: 2px 10px; border-radius: 100px; border: 1px solid rgba(255,184,0,0.25); display: inline-block; }
+.lcBigStats { display: flex; gap: 28px; margin-bottom: 24px; flex-wrap: wrap; }
+.lcBigStat {}
+.lcBigVal { display: block; font-size: 1.85rem; font-weight: 900; background: linear-gradient(135deg,#ffb800,#ff3d8f); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.lcBigLbl { font-size: .7rem; font-weight: 700; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: .05em; }
+.diffBars { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.diffBar {}
+.diffBarLabel { display: flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 700; margin-bottom: 6px; }
+.diffDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.diffCount { margin-left: auto; color: rgba(255,255,255,0.3); font-size: .75rem; }
+.diffTrack { height: 6px; background: rgba(255,255,255,0.06); border-radius: 100px; overflow: hidden; }
+.diffFill { height: 100%; border-radius: 100px; }
+.lcBtn { display: inline-flex; align-items: center; gap: 7px; padding: 10px 20px; background: rgba(255,184,0,0.1); border: 1px solid rgba(255,184,0,0.3); border-radius: 100px; font-size: .84rem; font-weight: 700; color: #ffb800; transition: all .2s; }
+.lcBtn:hover { background: rgba(255,184,0,0.2); }
+
+/* Donut */
+.donutWrap { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.donutLabel { position: absolute; text-align: center; pointer-events: none; }
+.donutNum { display: block; font-size: 1.6rem; font-weight: 900; color: #fff; }
+.donutSub { font-size: .65rem; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: .06em; }
+
+/* CP Grid */
+.cpGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 36px; }
+.cpCard { padding: 24px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 20px; display: flex; flex-direction: column; gap: 16px; transition: all .25s; backdrop-filter: blur(20px); cursor: default; }
+.cpCard:hover { box-shadow: 0 0 30px rgba(0,212,255,0.1); }
+.cpCardTop { display: flex; align-items: center; justify-content: space-between; }
+.cpInfo { display: flex; align-items: center; gap: 12px; }
+.cpIconBox { width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.cpName { font-size: .95rem; font-weight: 800; color: #fff; }
+.cpHandle { font-family: 'JetBrains Mono',monospace; font-size: .74rem; margin-top: 1px; }
+.cpBadge { padding: 3px 12px; border-radius: 100px; font-size: .72rem; font-weight: 800; }
+.cpStats { display: flex; background: rgba(255,255,255,0.03); border-radius: 12px; overflow: hidden; }
+.cpStat { flex: 1; padding: 12px 10px; text-align: center; border-right: 1px solid rgba(255,255,255,0.06); }
+.cpStat:last-child { border-right: none; }
+.cpStatVal { display: block; font-size: 1.1rem; font-weight: 900; color: #fff; }
+.cpStatLbl { display: block; font-size: .64rem; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: .04em; margin-top: 2px; }
+.cpAchievements { display: flex; flex-direction: column; gap: 6px; }
+.cpAchItem { font-size: .78rem; color: rgba(255,255,255,0.5); }
+.cpBtn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 100px; font-size: .8rem; font-weight: 700; border: 1px solid; transition: all .2s; align-self: flex-start; }
+
+/* Bottom */
+.bottomRow { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; }
+.globeCard { padding: 28px; }
+.globeTitle { font-size: 1.1rem; font-weight: 900; margin-bottom: 4px; }
+.globeSub { font-size: .8rem; color: rgba(255,255,255,0.35); margin-bottom: 16px; }
+.achCard { padding: 28px; }
+.achTitle { display: flex; align-items: center; gap: 8px; font-size: 1.1rem; font-weight: 900; margin-bottom: 20px; background: linear-gradient(135deg,#00d4ff,#7c5af5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.achList { display: flex; flex-direction: column; gap: 4px; }
+.achItem { display: flex; align-items: flex-start; gap: 10px; padding: 12px; border-radius: 12px; border: 1px solid transparent; transition: all .2s; cursor: default; }
+.achIcon { font-size: 1.1rem; flex-shrink: 0; }
+.achText { font-size: .84rem; color: rgba(255,255,255,0.65); line-height: 1.5; }
+.achItem:hover { border-color: rgba(0,212,255,0.15); }
+
+@media(max-width:1000px){ .cpGrid { grid-template-columns: 1fr 1fr; } .bottomRow { grid-template-columns: 1fr; } .lcCard { grid-template-columns: 1fr; } .donutWrap { display: none; } }
+@media(max-width:680px){ .cpGrid { grid-template-columns: 1fr; } .lcBigStats { gap: 16px; } }

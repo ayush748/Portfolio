@@ -1,0 +1,569 @@
+.headerRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.manualNote {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+}
+
+/* KPI Strip */
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--border-strong);
+  border-left: 1px solid var(--border-strong);
+}
+
+.metricCell {
+  padding: 24px 18px;
+  border-right: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+  background: rgba(12, 14, 18, 0.62);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.metricCode {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.metricVal {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.val_lime { color: var(--lime); }
+.val_blue { color: var(--blue); }
+.val_violet { color: var(--violet); }
+.val_amber { color: var(--amber); }
+
+.bg_lime { background: var(--lime); }
+.bg_blue { background: var(--blue); }
+.bg_violet { background: var(--violet); }
+.bg_amber { background: var(--amber); }
+
+.badge_amber { border-color: rgba(245, 185, 66, 0.45); color: var(--amber); background: rgba(245, 185, 66, 0.08); }
+.badge_violet { border-color: rgba(158, 123, 255, 0.45); color: var(--violet); background: var(--violet-dim); }
+.badge_blue { border-color: rgba(100, 163, 255, 0.45); color: var(--blue); background: var(--blue-dim); }
+
+.metricLabel {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Platform Rating Cards */
+.platformGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.platformCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--border-strong);
+  background: rgba(11, 13, 17, 0.72);
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.platformCard:hover {
+  border-color: var(--lime-border);
+  transform: translateY(-2px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.platformId {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iconBox {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.platformName {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.platformHandle {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-muted);
+}
+
+.rankBadge {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border: 1px solid;
+}
+
+.ratingRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.ratingMeta {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.ratingNum {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.ratingMax {
+  font-family: var(--font-mono);
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+}
+
+.barTrack {
+  position: relative;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.barMax {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.barCurrent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+}
+
+.cardFoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.openLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--lime);
+}
+
+/* Analytics Split */
+.analyticsSplit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.analyticsPanel {
+  border: 1px solid var(--border-strong);
+  background: rgba(11, 13, 17, 0.72);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.panelHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.panelTag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--lime);
+}
+
+.panelSub {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--text-muted);
+}
+
+.diffBody {
+  display: grid;
+  grid-template-columns: 156px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.donutWrap {
+  position: relative;
+  width: 156px;
+  height: 156px;
+}
+
+.donutSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.donutCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutTotal {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.donutSub {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.diffBars,
+.contestBars {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.diffItem,
+.contestItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.diffRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.84rem;
+}
+
+.diffLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+}
+
+.diffDot {
+  width: 7px;
+  height: 7px;
+}
+
+.contestName {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.diffVal {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text);
+}
+
+.diffPct {
+  color: var(--text-muted);
+  font-size: 0.68rem;
+}
+
+.diffTrack {
+  height: 7px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.diffFill {
+  height: 100%;
+}
+
+.syncNote {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--text-muted);
+}
+
+/* Honor Bar */
+.honorBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 20px 22px;
+  margin-top: 20px;
+  border: 1px solid var(--lime-border);
+  background: var(--lime-dim);
+}
+
+.honorLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.honorTitle {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.honorSub {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.honorTag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--lime);
+  border: 1px solid var(--lime-border);
+  padding: 4px 10px;
+}
+
+/* Profile Links */
+.profilesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+
+.profileRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.18s ease;
+}
+
+.profileRow:hover {
+  background: var(--bg-hover);
+}
+
+.profileRow:hover .profileArrow {
+  color: var(--lime);
+  transform: translate(2px, -2px);
+}
+
+.profilePlatform {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.profileHandle {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.profileRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profileRating {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.profileArrow {
+  color: var(--text-muted);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+/* Education & Certifications Split */
+.eduSplit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 44px;
+  margin-top: 52px;
+  padding-top: 38px;
+  border-top: 1px solid var(--border);
+}
+
+.subHeader {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--lime);
+  margin-bottom: 20px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--border-strong);
+  padding-left: 20px;
+  gap: 22px;
+}
+
+.timelineItem {
+  position: relative;
+}
+
+.tlDot {
+  position: absolute;
+  left: -24px;
+  top: 7px;
+  width: 7px;
+  height: 7px;
+  background: var(--lime);
+}
+
+.tlBody {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tlTop,
+.tlSub {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tlSub {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.certList {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.certRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.certCode {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--blue);
+  margin-top: 3px;
+}
+
+.certName {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.certIssuer {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .metricsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .platformGrid,
+  .analyticsSplit {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .metricsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .profilesGrid,
+  .eduSplit,
+  .diffBody {
+    grid-template-columns: 1fr;
+  }
+  .donutWrap {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}
